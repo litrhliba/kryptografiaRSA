@@ -92,12 +92,8 @@ Projekt obejmuje implementację podręcznikowego kryptosystemu **RSA** od podsta
 * **Asymetria szyfrowania i deszyfrowania:** Wykładnik publiczny $e = 65537 = 2^{16} + 1$ wymaga jedynie 16 podniesień do kwadratu i 1 mnożenia niezależnie od długości klucza, podczas gdy wykładnik prywatny $d \approx n$ ma pełną długość bitową modułu ($2048$ lub $4096$ bitów).
 * **Optymalizacja CRT (algorytm Garnera):** Rozbicie potęgowania modulo $n$ na dwa niezależne potęgowania modulo $p$ i modulo $q$ (o połowie mniejszej długości bitowej $b/2$) redukuje złożoność teoretyczną z $O(b^3)$ do $2 \cdot O((b/2)^3) = \frac{1}{4} O(b^3)$ oraz zmniejsza szczytową alokację pamięci roboczej `tracemalloc` podczas deszyfrowania.
 
-| Operacja / Prymityw | RSA-2048: Czas CPU (95% CI) | RSA-2048: Szczytowy RAM | RSA-4096: Czas CPU (95% CI) | RSA-4096: Szczytowy RAM |
-| :--- | :---: | :---: | :---: | :---: |
-| **Szyfrowanie (`RSAEP`, $e = 65537$)** | `... ± ... ms` | `... KB` | `... ± ... ms` | `... KB` |
-| **Deszyfrowanie klasyczne (`RSADP`, $d$)** | `... ± ... ms` | `... KB` | `... ± ... ms` | `... KB` |
-| **Deszyfrowanie CRT (algorytm Garnera)** | `... ± ... ms` | `... KB` | `... ± ... ms` | `... KB` |
-| **Zysk wydajnościowy CRT** | **`...x` szybciej** | **`...%` mniej RAM** | **`...x` szybciej** | **`...%` mniej RAM** |
+D:\React_JS\czystaPasja\assets\rsa_stage3_crt_asymmetry.png
+D:\React_JS\czystaPasja\assets\rsa_stage3_ram.png
 
 ![Asymetria czasowa RSA i przyspieszenie CRT](assets/rsa_stage3_cpu.png)
 
