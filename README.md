@@ -22,14 +22,6 @@ Projekt obejmuje implementację podręcznikowego kryptosystemu **RSA** od podsta
 
 ---
 
-## Skład grupy
-
-| Członek zespołu | Zakres odpowiedzialności |
-| :--- | :--- |
-| **Rutyna Oleksandr** | Programowanie, analiza problemów, arytmetyka modularna, algebra |
-
-
----
 
 ## Harmonogram prac i kamienie milowe
 
