@@ -27,7 +27,7 @@ Projekt obejmuje implementację podręcznikowego kryptosystemu **RSA** od podsta
 | Członek zespołu | Zakres odpowiedzialności |
 | :--- | :--- |
 | **Rutyna Oleksandr** | Programowanie, analiza problemów, arytmetyka modularna, algebra |
-| **Miazek Wojciech** | Programowanie, analiza problemów, arytmetyka modularna, algebra |
+
 
 ---
 
