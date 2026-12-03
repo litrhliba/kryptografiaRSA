@@ -82,6 +82,7 @@ Projekt obejmuje implementację podręcznikowego kryptosystemu **RSA** od podsta
 ### Etap 2: Generowanie liczb pierwszych oraz porównanie Miller-Rabin vs. AKS (`primes.py`)
 
 <img width="3869" height="1469" alt="rsa_stage2_mr_vs_aks" src="https://github.com/user-attachments/assets/1815400c-1a4b-46a7-aeee-2a3c7e40e06d" />
+<img width="2520" height="1530" alt="rsa_stage3_ram" src="https://github.com/user-attachments/assets/54209c2c-a035-4f18-9f3f-46df8f56714f" />
 
 <img width="3871" height="1469" alt="rsa_stage2_generation" src="https://github.com/user-attachments/assets/df8f7f73-62b9-415c-aee9-d2b086905970" />
 
@@ -92,9 +93,6 @@ Projekt obejmuje implementację podręcznikowego kryptosystemu **RSA** od podsta
 * **Asymetria szyfrowania i deszyfrowania:** Wykładnik publiczny $e = 65537 = 2^{16} + 1$ wymaga jedynie 16 podniesień do kwadratu i 1 mnożenia niezależnie od długości klucza, podczas gdy wykładnik prywatny $d \approx n$ ma pełną długość bitową modułu ($2048$ lub $4096$ bitów).
 * **Optymalizacja CRT (algorytm Garnera):** Rozbicie potęgowania modulo $n$ na dwa niezależne potęgowania modulo $p$ i modulo $q$ (o połowie mniejszej długości bitowej $b/2$) redukuje złożoność teoretyczną z $O(b^3)$ do $2 \cdot O((b/2)^3) = \frac{1}{4} O(b^3)$ oraz zmniejsza szczytową alokację pamięci roboczej `tracemalloc` podczas deszyfrowania.
 
-D:\React_JS\czystaPasja\assets\rsa_stage3_crt_asymmetry.png
-D:\React_JS\czystaPasja\assets\rsa_stage3_ram.png
+<img width="4019" height="1632" alt="rsa_stage3_crt_asymmetry" src="https://github.com/user-attachments/assets/61b707e1-933e-4eed-8771-6483d35d5467" />
+<img width="2520" height="1530" alt="rsa_stage3_ram" src="https://github.com/user-attachments/assets/80e2ac6c-0423-4599-bfbb-fb1acd55133e" />
 
-![Asymetria czasowa RSA i przyspieszenie CRT](assets/rsa_stage3_cpu.png)
-
-![Szczytowa alokacja pamięci RAM w Etapie 3](assets/rsa_stage3_ram.png)
