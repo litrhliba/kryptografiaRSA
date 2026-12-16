@@ -257,3 +257,30 @@ def generate_rsa_prime_pair(key_bits: int, e: int = 65537, k: int = 64) -> tuple
 
         if (p * q).bit_length() == key_bits:
             return p, q
+
+if __name__ == "__main__":
+    import time
+    import tracemalloc
+
+    for bits, p in [(10, 521), (12, 2053)]:
+        # Miller-Rabin
+        tracemalloc.start()
+        t0 = time.perf_counter()
+        res_mr = is_probable_prime(p, k=64)
+        t_mr = (time.perf_counter() - t0) * 1000.0
+        _, ram_mr = tracemalloc.get_traced_memory()
+        tracemalloc.stop()
+
+        # AKS
+        tracemalloc.start()
+        t0 = time.perf_counter()
+        res_aks = is_prime_aks(p)
+        t_aks = (time.perf_counter() - t0) * 1000.0
+        _, ram_aks = tracemalloc.get_traced_memory()
+        tracemalloc.stop()
+
+        assert res_mr == res_aks is True
+        print(f"=== Liczba pierwsza {bits}-bitowa (p = {p}) ===")
+        print(f"  Miller-Rabin (k=64) : {t_mr:8.4f} ms | RAM: {ram_mr / 1024:5.2f} KB")
+        print(f"  AKS (determinist.)  : {t_aks:8.2f} ms | RAM: {ram_aks / 1024:5.2f} KB")
+        print(f"  Różnica czasu       : AKS wolniejszy o {t_aks / t_mr:,.0f}x\n")
