@@ -28,5 +28,5 @@
 * **Teoretyczny zysk $\sim 4\times$:** Przy sześciennej złożoności potęgowania modularnego wykonanie dwóch operacji na liczbach o połowie mniejszej długości bitowej redukuje koszt obliczeń do $2 \cdot (b/2)^3 = \frac{1}{4}b^3$.
 
 ### Slajd 4: Demo na żywo — weryfikacja poprawności (Etap 2 i 3)
-* **Porównanie testu Millera-Rabina z algorytmem AKS:** Moduł primes.py
-* **Asymetria wykładników, CRT i metoda Garnera:** Moduł demo_e_vs_d.py
+* **Porównanie testu Millera-Rabina z algorytmem AKS:** Moduł `primes.py`
+* **Asymetria wykładników, CRT i metoda Garnera:** Moduł `demo_e_vs_d.py`
