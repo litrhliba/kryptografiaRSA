@@ -1,9 +1,3 @@
-"""
-encoding.py - Prymitywy konwersji bajtowej zgodne ze standardem PKCS#1 (RFC 8017, sekcja 4)
-Autorzy: Oleksandr Rutyna, Wojciech Miazek
-"""
-
-
 def os2ip(octet_string: bytes | bytearray) -> int:
     """
     OS2IP (Octet String to Integer Primitive, RFC 8017 Section 4.2).
