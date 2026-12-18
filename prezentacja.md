@@ -15,7 +15,7 @@
 
 ### Slajd 1: Fundamenty numeryczne i pułapki dużych liczb (Etap 1)
 * **Iteracyjna tożsamość Bézouta:** Wyznaczanie odwrotności modularnej $d \equiv e^{-1} \pmod{\varphi(n)}$ zaimplementowano iteracyjnie, aby uniknąć przekroczenia limitu stosu rekurencji CPythona przy liczbach 2048- i 4096-bitowych.
-* **Potęgowanie modularne:**Algorytm binarny *Square-and-Multiply* o złożoności $O(\log e)$ zestawiony z wbudowanym `pow(b, e, m)` opartym na algorytmie okna ślizgowego (*Sliding Window*) w języku C.
+* **Potęgowanie modularne:** Algorytm binarny *Square-and-Multiply* o złożoności $O(\log e)$ zestawiony z wbudowanym `pow(b, e, m)` opartym na algorytmie okna ślizgowego (*Sliding Window*) w języku C.
 
 ### Slajd 2: Test Millera-Rabina vs. AKS oraz liczby Carmichaela (Etap 2)
 * **Test Millera-Rabina ($k = 64$):** Rozkład $n - 1 = d \cdot 2^s$ i badanie nietrywialnych pierwiastków jedynki modulo $n$ dla losowych świadków z modułu `secrets` ogranicza błąd jednostronny do poziomu $\le 4^{-64} = 2^{-128}$.
@@ -28,6 +28,5 @@
 * **Teoretyczny zysk $\sim 4\times$:** Przy sześciennej złożoności potęgowania modularnego wykonanie dwóch operacji na liczbach o połowie mniejszej długości bitowej redukuje koszt obliczeń do $2 \cdot (b/2)^3 = \frac{1}{4}b^3$.
 
 ### Slajd 4: Demo na żywo — weryfikacja poprawności (Etap 2 i 3)
-* **Odporność na pseudopierwsze:** Uruchomienie testu na liczbie Carmichaela `561` — pokazanie fałszywej akceptacji przez test Fermata i odrzucenia przez `is_probable_prime`.
-* **Strażnik zakresu RFC 8017:** Próba zaszyfrowania wartości $m \ge n$ i przechwycenie wyjątku `ValueError`, chroniącego przed utratą informacji modulo $n$.
-* **Pełny cykl *round-trip*:** Konwersja tekstu przez `OS2IP`, szyfrowanie `RSAEP`, zapis do bajtów `I2OSP` oraz porównanie wyniku deszyfrowania klasycznego (`RSADP`) z metodą CRT.
+* **Porównanie testu Millera-Rabina z algorytmem AKS:** Moduł primes.py
+* **Asymetria wykładników, CRT i metoda Garnera:** Moduł demo_e_vs_d.py
