@@ -1,8 +1,3 @@
-"""
-test_rsa_core.py - Testy jednostkowe dla modułów encoding.py oraz rsa_core.py
-Autorzy: Oleksandr Rutyna, Wojciech Miazek
-"""
-
 import secrets
 import unittest
 from encoding import i2osp, os2ip
