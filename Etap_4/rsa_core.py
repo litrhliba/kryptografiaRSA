@@ -1,8 +1,3 @@
-"""
-rsa_core.py - Generowanie par kluczy RSA, prymitywy RSAEP/RSADP oraz deszyfrowanie CRT (RFC 8017)
-Autorzy: Oleksandr Rutyna, Wojciech Miazek
-"""
-
 from dataclasses import dataclass
 from encoding import i2osp, os2ip
 from math_utils import mod_inverse
