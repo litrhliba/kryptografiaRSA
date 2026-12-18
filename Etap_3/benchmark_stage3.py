@@ -1,8 +1,3 @@
-"""
-benchmark_stage3.py - Wielokrotny mikrobenchmark asymetrii e vs. d, zysku CRT oraz pamięci RAM
-Autorzy: Oleksandr Rutyna, Wojciech Miazek
-"""
-
 import csv
 import gc
 import math
